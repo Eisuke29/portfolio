@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#100e19">
+  <title>骨格推定を試す | ダンス動画の骨格推定</title>
+  <meta name="description" content="サンプル・動画ファイル・カメラの映像に17点の骨格を重ねるブラウザ体験版。映像は端末内で処理します。">
+  <link rel="stylesheet" href="style.css?v=20261101210000">
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../work10.html">← 作品の紹介へ</a>
+    <span class="tag">WEB EXPERIENCE</span>
+  </header>
+  <main class="app">
+    <div class="intro">
+      <div><p class="eyebrow">DANCE POSE ESTIMATION</p><h1>骨格推定を試す</h1></div>
+      <p>動きに、17点の骨格を重ねる。<br><span>動画・カメラの映像は、この端末の中で処理します。</span></p>
+    </div>
+
+    <section class="source-panel" aria-labelledby="sourceHeading">
+      <div class="section-label"><h2 id="sourceHeading">1 <span>映像を選ぶ</span></h2><span class="small-note">カメラなしでも試せます</span></div>
+      <div class="source-buttons">
+        <button id="sampleButton" class="source-button primary" type="button"><span class="button-icon" aria-hidden="true">▶</span><span><b>サンプルで試す</b><small>8秒のダンス映像</small></span></button>
+        <label class="source-button file-button" for="videoFile"><span class="button-icon" aria-hidden="true">＋</span><span><b>動画を選ぶ</b><small>自分の端末から読み込む</small></span><input id="videoFile" type="file" accept="video/*,.mp4,.webm,.mov,.m4v"></label>
+        <button id="cameraButton" class="source-button" type="button"><svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="m16 10 6-3v10l-6-3"/></svg><span><b>カメラを使う</b><small>全身が入る位置で</small></span></button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">最初に映像を選んでください。モデルの読み込みは初回のみ約8MBです。</p>
+    </section>
+
+    <section class="workspace" aria-labelledby="previewHeading">
+      <div class="preview-column">
+        <div class="preview-title"><h2 id="previewHeading">2 <span>動きを見る</span></h2><span id="sourceName" class="source-name">映像未選択</span></div>
+        <div class="stage" id="stage" aria-busy="false">
+          <canvas id="resultCanvas" width="960" height="506" aria-label="骨格推定の結果"></canvas>
+          <div class="empty-state" id="emptyState"><div class="focus-icon" aria-hidden="true">＋</div><b>映像を選ぶと、ここに表示されます</b><p>まずはサンプルで、<br>骨格と手の動きを見てみてください。</p></div>
+          <div id="loading" class="loading" hidden><span class="spinner" aria-hidden="true"></span><b id="loadingLabel">準備しています</b></div>
+          <div class="stage-meta" id="stageMeta" hidden><span id="pointsCount">0 / 17点</span><span id="inferenceTime">— ms</span></div>
+        </div>
+        <div class="transport" id="transport" hidden>
+          <button id="playButton" class="plain-button" type="button" aria-label="再生">▶ 再生</button>
+          <input id="timeline" type="range" min="0" max="8" step="0.01" value="0" aria-label="再生位置">
+          <span id="timeLabel" class="time-label">0:00 / 0:08</span>
+        </div>
+        <p class="sample-credit" id="sampleCredit" hidden>サンプル映像：<a href="https://www.pexels.com/video/video-of-a-man-dancing-7571381/" target="_blank" rel="noopener">Antoni Shkraba / Pexels</a>（<a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>）。公開比較映像の入力側を使っています。</p>
+      </div>
+
+      <aside class="controls" aria-labelledby="displayHeading">
+        <h2 id="displayHeading">3 <span>見え方を変える</span></h2>
+        <fieldset class="view-modes"><legend>表示</legend><label><input type="radio" name="viewMode" value="overlay" checked><span>映像＋骨格</span></label><label><input type="radio" name="viewMode" value="skeleton"><span>骨格だけ</span></label></fieldset>
+        <label class="switch-row"><span><b>手の軌跡</b><small>手首の動きを線で残す</small></span><input id="trailToggle" type="checkbox"></label>
+        <label class="switch-row"><span><b>左右反転</b><small>鏡のように表示する</small></span><input id="mirrorToggle" type="checkbox"></label>
+        <div class="threshold"><label for="threshold">点を表示する確かさ <output id="thresholdValue">0.25</output></label><input id="threshold" type="range" min="0.1" max="0.8" step="0.05" value="0.25"><p>値を上げると、確かな点だけを表示します。</p></div>
+        <div class="save-controls"><button class="plain-button" id="imageButton" type="button" disabled>画像を保存</button><button class="plain-button" id="recordButton" type="button" disabled>録画を始める</button><p id="recordNote">録画は最大30秒・無音です。</p><a id="recordDownload" class="download-link" hidden>録画を保存 ↓</a></div>
+        <button id="stopButton" type="button" class="stop-button" disabled>映像を閉じる</button>
+      </aside>
+    </section>
+    <details class="about"><summary>使い方・MATLAB版との違い</summary><div>
+      <p>サンプルか動画を選ぶと再生に合わせて骨格を重ねます。一時停止やシークでも姿勢を確認できます。カメラはボタンを押したときだけ使用を求め、「映像を閉じる」かページを離れると停止します。</p>
+      <p><b>このWeb版は、1人の姿勢を推定するMoveNet SinglePose Lightningを使っています。</b>元のMATLAB作品で使ったYOLOv4＋HRNetとはモデルが異なるため、結果や処理速度も異なります。複数人の同時認識には対応していません。</p>
+      <p>初回はモデルを読み込みます。暗い映像、体が隠れる場面、速い動きでは骨格がずれることがあります。動画の再生形式や録画の対応はブラウザによって異なります。カメラはHTTPSまたはlocalhostで使用してください。</p>
+      <p>認識：<a href="https://github.com/tensorflow/tfjs-models/tree/master/pose-detection/src/movenet" target="_blank" rel="noopener">MoveNet / TensorFlow.js</a>（<a href="licenses/Apache-2.0.txt">Apache License 2.0</a>）。<a href="../../work10.html">元の作品と比較結果を見る →</a></p>
+    </div></details>
+  </main>
+  <video id="sourceVideo" playsinline muted preload="metadata" hidden></video>
+  <script src="app.js?v=20261101210000"></script>
+</body>
+</html>

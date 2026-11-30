@@ -1,0 +1,15 @@
+D37.4 W4 decoration assets (all CC0 1.0 Universal)
+
+1) public/assets/props/racing/*.glb  (grandStand, grandStandCovered, bannerTowerGreen, bannerTowerRed,
+   flagCheckers, flagGreen, flagRed, billboard, billboardLow, tent, pylon, overhead, lightRed, lightRedDouble)
+   Kenney "Racing Kit" 2.0, created/distributed by Kenney (www.kenney.nl), License: Creative Commons Zero (CC0)
+   http://creativecommons.org/publicdomain/zero/1.0/  (original License.txt is kept in props/racing/)
+   The billboard advertisement texture is replaced at runtime by our own banner art.
+
+2) public/assets/props/crowd/spectator.glb
+   Quaternius "Universal Animation Library [Standard]" (UAL1_Standard.glb), CC0 1.0 Universal
+   https://creativecommons.org/publicdomain/zero/1.0/  Models by @Quaternius (https://www.patreon.com/quaternius)
+   Reduced copy: only the Mannequin mesh and five animations (Dance_Loop, Idle_Loop, Idle_Talking_Loop, Interact,
+   Jump_Loop) were kept; the original License.txt is kept in props/crowd/.
+
+3) Banners and stickers are drawn at runtime with CanvasTexture (invented marks only; no real company logos).

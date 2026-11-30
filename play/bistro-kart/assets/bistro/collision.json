@@ -1,0 +1,770 @@
+{
+  "vertexCount": 1460686,
+  "indexCount": 1460688,
+  "collisionTriangles": 486896,
+  "fullyInsideTriangles": 455599,
+  "sourcePartialCandidates": 20886,
+  "clippedSourceTrianglesKept": 20886,
+  "sourceTriangles": 1685477,
+  "excludedObjects": [
+    {
+      "name": "StringLight_Wind_20",
+      "triangles": 3708,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "StringLight_Wind_19",
+      "triangles": 3708,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "StringLight_Wind_18",
+      "triangles": 3708,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "StringLight_Wind_15",
+      "triangles": 3708,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "StringLight_Wind_14",
+      "triangles": 3708,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___9__6311",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___8__6309",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___7__6307",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___6__6305",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___5__6303",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___4__6301",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___3__6299",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___2__6297",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___15__6295",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___14__6293",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___13__6291",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___12__6289",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___11__6287",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B___10__6285",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B__6283",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01B_6281",
+      "triangles": 3763,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___9__6279",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___8__6277",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___7__6275",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___6__6273",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___5__6271",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___4__6269",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___3__6267",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___2__6265",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___11__6263",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a___10__6261",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a__6259",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_StreetLight_01a_6257",
+      "triangles": 10824,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e9_6069",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e8_6067",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e7_6065",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e6_6063",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e5_6061",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e4_6059",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e3_6057",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e2_6055",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e1_6053",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01e_6051",
+      "triangles": 3360,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01d1_6049",
+      "triangles": 3482,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01d_6047",
+      "triangles": 3482,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01c_6045",
+      "triangles": 4348,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01b1_6043",
+      "triangles": 3760,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_flowers_01b_6041",
+      "triangles": 3760,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___9__6039",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___8__6037",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___7__6035",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___6__6033",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___5__6031",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___4__6029",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___3__6027",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___2__6025",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___11__6023",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a___10__6021",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a__6019",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___9__6017",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___8__6015",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___7__6013",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___6__6011",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___5__6009",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___4__6007",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___3__6005",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___2__6003",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___11__6001",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1___10__5999",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1__5997",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a1_5995",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Paris_Flowers_01a_5993",
+      "triangles": 18196,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Linde_Tree_Large_linde_tree_large_4051",
+      "triangles": 45540,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4049",
+      "triangles": 16995,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4047",
+      "triangles": 336,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4045",
+      "triangles": 5373,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4043",
+      "triangles": 4406,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4041",
+      "triangles": 648,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4039",
+      "triangles": 5373,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4037",
+      "triangles": 336,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4035",
+      "triangles": 326,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4033",
+      "triangles": 4638,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4031",
+      "triangles": 2684,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4029",
+      "triangles": 16076,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4027",
+      "triangles": 988,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4025",
+      "triangles": 10093,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4023",
+      "triangles": 5026,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4021",
+      "triangles": 25030,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4019",
+      "triangles": 10163,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4017",
+      "triangles": 990,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4015",
+      "triangles": 37366,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4013",
+      "triangles": 7100,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_Ivy_Ivy_4011",
+      "triangles": 1296,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_cylinder_low1_4009",
+      "triangles": 1965,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_cylinder_low_4007",
+      "triangles": 1965,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_low9_4005",
+      "triangles": 795,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_low5_4003",
+      "triangles": 795,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_low4_4001",
+      "triangles": 795,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_low3_3999",
+      "triangles": 795,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_low_3997",
+      "triangles": 795,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low_bend4_3995",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low_bend3_3993",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low_bend2_3991",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low_bend1_3989",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low_bend_3987",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low9_3985",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low8_3983",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low7_3981",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low6_3979",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low2_3977",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low14_3975",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low13_3973",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low12_3971",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low11_3969",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low10_3967",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low1_3965",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_low_3963",
+      "triangles": 1869,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_high6_3961",
+      "triangles": 3288,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_long_high5_3959",
+      "triangles": 3288,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_box_high_3957",
+      "triangles": 1445,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3955",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3953",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3951",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3949",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3947",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3945",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3943",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3941",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior_bux_hedge_ball_small_3939",
+      "triangles": 635,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior__lod0_Italian_Cypress6_3933",
+      "triangles": 25808,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior__lod0_Italian_Cypress5_3931",
+      "triangles": 25808,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior__lod0_Italian_Cypress4_3929",
+      "triangles": 25808,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior__lod0_Italian_Cypress3_3927",
+      "triangles": 25808,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior__lod0_Italian_Cypress2_3925",
+      "triangles": 25808,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior__lod0_Italian_Cypress1_3923",
+      "triangles": 25808,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "Bistro_Research_Exterior__lod0_Italian_Cypress_3921",
+      "triangles": 25808,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "StringLight_Wind_21",
+      "triangles": 3708,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "StringLight_Wind_22",
+      "triangles": 3708,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    },
+    {
+      "name": "StringLight_Wind_23",
+      "triangles": 3708,
+      "rule": "whole-word vegetation tokens; Street pavement object names take precedence over leaf-texture material names"
+    }
+  ],
+  "includedObjects": 1157,
+  "verticesUrl": "collision-vertices.bin",
+  "indicesUrl": "collision-indices.bin",
+  "vertexBytes": 17528232,
+  "indexBytes": 5842752,
+  "verticesSha256": "7426e1db8762b9e933206f8ac750a6cf63fd7cc547bc7fcd8f14d6e65dbedde6",
+  "indicesSha256": "a307955bf576b4dc619ec521d6259d1afbf38d1ae8342cff1f17a4b42a79732b",
+  "sourceHeightBandMeters": [
+    -1.0,
+    3.0
+  ],
+  "coordinateOrder": "glTF X,Z,-Y; Float32 xyz / Uint32 triangle indices (source indices sequential, support quad shares vertices)",
+  "supportPatches": [
+    {
+      "id": "bistro_street_gap_13_-20_v1",
+      "sourceCenterXY": [
+        13.059707763954345,
+        -20.68174055183459
+      ],
+      "sizeM": [
+        0.8,
+        0.8
+      ],
+      "sourceBoundsXY": [
+        [
+          12.659707763954344,
+          -21.08174055183459
+        ],
+        [
+          13.459707763954345,
+          -20.28174055183459
+        ]
+      ],
+      "sourceHeightM": 0.33933462810516357,
+      "groundY": 0.33933462810516357,
+      "reason": "support a small measured gap in existing pavement",
+      "vertexStart": 1460682,
+      "vertexCount": 4,
+      "indexStart": 1460682,
+      "indexCount": 6,
+      "winding": "up +Y in glTF",
+      "endpointHeightMeasurements": [
+        {
+          "sourceXY": [
+            12.909707763954344,
+            -20.63174055183459
+          ],
+          "heightM": 0.3398315906524658,
+          "normalZ": 0.999824047088623,
+          "object": "Bistro_Research_Exterior_Paris_Street_13_NormalFix_14"
+        },
+        {
+          "sourceXY": [
+            13.309707763954345,
+            -20.73174055183459
+          ],
+          "heightM": 0.34483766555786133,
+          "normalZ": 0.9997283816337585,
+          "object": "Bistro_Research_Exterior_Paris_Street_13_NormalFix_14"
+        }
+      ],
+      "endpointHeightDifferenceM": 0.005006074905395508
+    }
+  ]
+}

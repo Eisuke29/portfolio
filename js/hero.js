@@ -320,6 +320,18 @@ lastH = canvas.clientHeight;
 resize();
 // 書体の読み込みが終わってから、名前の形を取り直す
 document.fonts?.ready.then(redraw);
+// Google Fonts の CSS はあとから読み込まれるので、ready のあとで名前の書体が届くことがある。
+// 書体が届いたとき・名前の大きさや位置が変わったときにも作り直す（代わりの書体の形のまま残らないように）
+document.fonts?.addEventListener("loadingdone", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(redraw, 60); });
+let lastName = "";
+new ResizeObserver(() => {
+  const r = nameEl.getBoundingClientRect();
+  const key = `${Math.round(r.width)}x${Math.round(r.height)}`;
+  if (key === lastName) return;
+  lastName = key;
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(redraw, 60);
+}).observe(nameEl);
 
 document.addEventListener("visibilitychange", syncAnimation);
 new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; syncAnimation(); }).observe(canvas);

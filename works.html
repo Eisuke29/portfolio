@@ -15,9 +15,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="css/v2.css?v=20261101145932">
-  <link rel="stylesheet" href="css/v2-motion.css?v=20261101145932">
-  <link rel="stylesheet" href="css/v3.css?v=20261101145932">
+  <link rel="stylesheet" href="css/v2.css?v=20261105180000">
+  <link rel="stylesheet" href="css/v2-motion.css?v=20261105180000">
+  <link rel="stylesheet" href="css/v3.css?v=20261105180000">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ<wbr>スキップ</a>
@@ -41,21 +41,21 @@
     <section class="page-hero wrap">
       <p class="eyebrow" data-hero>Works</p>
       <h1 class="section-title" data-split data-hero>All Works<small>作品一覧</small></h1>
-      <p class="count reveal" data-hero role="status" aria-live="polite" aria-atomic="true"><span id="shown">10</span> / 10 works</p>
+      <p class="count reveal" data-hero role="status" aria-live="polite" aria-atomic="true"><span id="shown">12</span> / 12 works</p>
     </section>
 
     <div class="toolbar">
       <div class="wrap" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
         <div class="filters" id="filters" role="group" aria-label="種類で絞り込む">
           <span class="pill" aria-hidden="true"></span>
-          <button type="button" data-f="all" aria-pressed="true">すべて<sup>10</sup></button>
-          <button type="button" data-f="play" aria-pressed="false">遊べる<sup>7</sup></button>
-          <button type="button" data-f="web" aria-pressed="false">Webアプリ<sup>2</sup></button>
-          <button type="button" data-f="game" aria-pressed="false">ゲーム<sup>2</sup></button>
+          <button type="button" data-f="all" aria-pressed="true">すべて<sup>12</sup></button>
+          <button type="button" data-f="play" aria-pressed="false">遊べる<sup>10</sup></button>
+          <button type="button" data-f="web" aria-pressed="false">Webアプリ<sup>4</sup></button>
+          <button type="button" data-f="game" aria-pressed="false">ゲーム<sup>4</sup></button>
           <button type="button" data-f="interaction" aria-pressed="false">インタラクション<sup>3</sup></button>
           <button type="button" data-f="film" aria-pressed="false">映像<sup>2</sup></button>
           <button type="button" data-f="ui" aria-pressed="false">UI<sup>1</sup></button>
-          <button type="button" data-f="processing" aria-pressed="false">Processing<sup>2</sup></button>
+          <button type="button" data-f="processing" aria-pressed="false">Processing<sup>3</sup></button>
           <button type="button" data-f="vision" aria-pressed="false">画像認識<sup>1</sup></button>
           <button type="button" data-f="unity" aria-pressed="false">Unity<sup>2</sup></button>
         </div>
@@ -77,22 +77,22 @@
 
     <div class="wrap">
       <div class="works-grid" id="grid">
-    <article class="work-card reveal" data-filter="processing tool play" data-date="2025-09-12" data-no="1" style="--d:1">
-      <a href="work1.html" data-cursor="VIEW">
+    <article class="work-card reveal" data-filter="game web play" data-date="2026-11-03" data-no="1" style="--d:0">
+      <a href="work12.html" data-cursor="VIEW">
         <div class="work-media">
           <span class="work-no">01</span>
           <span class="badge play">PLAY</span>
-          <img src="images/thumbs/work1.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <img src="images/thumbs/work12.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="work-body">
-          <h2>ScrumCanvas</h2>
-          <p>ラグビーの<wbr>サインプレーを<wbr>可視化する<wbr>3D戦術シミュレーター</p>
-          <ul class="tags"><li>Processing</li><li>3D</li><li>個人制作</li></ul>
-          <div class="work-meta"><span>2025.09</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
+          <h2>BISTRO KART</h2>
+          <p class="ap">インストールなし。JavaScript とブラウザだけで街まるごとの3Dレースが動く</p>
+          <ul class="tags"><li>Three.js</li><li>物理エンジン</li><li>個人制作</li></ul>
+          <div class="work-meta"><span>2026.11</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
         </div>
       </a>
     </article>
-    <article class="work-card reveal" data-filter="game interaction processing play" data-date="2026-01-19" data-no="2" style="--d:2">
+    <article class="work-card reveal" data-filter="game interaction processing play" data-date="2026-01-19" data-no="2" style="--d:1">
       <a href="work2.html" data-cursor="VIEW">
         <div class="work-media">
           <span class="work-no">02</span>
@@ -107,72 +107,10 @@
         </div>
       </a>
     </article>
-    <article class="work-card reveal" data-filter="game unity play" data-date="2026-06-23" data-no="3" style="--d:0">
-      <a href="work3.html" data-cursor="VIEW">
-        <div class="work-media">
-          <span class="work-no">03</span>
-          <span class="badge play">PLAY</span>
-          <img src="images/thumbs/work3.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
-        </div>
-        <div class="work-body">
-          <h2>CHROMATIC SHIFT</h2>
-          <p>背景色を<wbr>切り<wbr>替えて<wbr>足場や<wbr>箱を<wbr>消しながら<wbr>進む<wbr>3Dパズルアクション</p>
-          <ul class="tags"><li>Unity</li><li>3D</li><li>個人制作</li></ul>
-          <div class="work-meta"><span>2026.06</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
-        </div>
-      </a>
-    </article>
-    <article class="work-card reveal" data-filter="film" data-date="2026-06-12" data-no="4" style="--d:1">
-      <a href="work4.html" data-cursor="VIEW">
-        <div class="work-media">
-          <span class="work-no">04</span>
-          <span class="badge">VIDEO</span>
-          <img src="images/thumbs/work4.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
-          <video data-src="images/work4.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-        </div>
-        <div class="work-body">
-          <h2>DriftWalk Theater</h2>
-          <p>RDWと<wbr>GVSを<wbr>用いた、<wbr>映像視聴中の<wbr>直線<wbr>移動感維持型 歩行誘導システム<wbr>（ビデオプロトタイプ）</p>
-          <ul class="tags"><li>映像</li><li>ビデオプロトタイプ</li><li>個人制作</li></ul>
-          <div class="work-meta"><span>2026.06</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
-        </div>
-      </a>
-    </article>
-    <article class="work-card reveal" data-filter="interaction unity play" data-date="2026-07-24" data-no="5" style="--d:2">
-      <a href="work5.html" data-cursor="VIEW">
-        <div class="work-media">
-          <span class="work-no">05</span>
-          <span class="badge play">PLAY</span>
-          <img src="images/thumbs/work5.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
-        </div>
-        <div class="work-body">
-          <h2>UNSPOKEN</h2>
-          <p>参加者自身が<wbr>操作体系を<wbr>構成する<wbr>ハンドジェスチャ・インタラクション</p>
-          <ul class="tags"><li>Unity</li><li>ハンドジェスチャ</li><li>個人制作</li></ul>
-          <div class="work-meta"><span>2026.07</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
-        </div>
-      </a>
-    </article>
-    <article class="work-card reveal" data-filter="film" data-date="2026-06-15" data-no="6" style="--d:0">
-      <a href="work6.html" data-cursor="VIEW">
-        <div class="work-media">
-          <span class="work-no">06</span>
-          <span class="badge">VIDEO</span>
-          <img src="images/thumbs/work6.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
-          <video data-src="images/work6.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-        </div>
-        <div class="work-body">
-          <h2>エレベーター</h2>
-          <p>作業を<wbr>終えた<wbr>主人公が、<wbr>帰る<wbr>ために<wbr>エレベーターへ<wbr>向かう。<wbr>何気ない<wbr>日常の<wbr>中に<wbr>違和感が<wbr>入り込む短編ホラー。</p>
-          <ul class="tags"><li>映像</li><li>ホラー</li><li>個人制作</li></ul>
-          <div class="work-meta"><span>2026.06</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
-        </div>
-      </a>
-    </article>
-    <article class="work-card reveal" data-filter="interaction play web" data-date="2026-10-19" data-no="7" style="--d:1">
+    <article class="work-card reveal" data-filter="interaction play web" data-date="2026-10-19" data-no="3" style="--d:2">
       <a href="work7.html" data-cursor="VIEW">
         <div class="work-media">
-          <span class="work-no">07</span>
+          <span class="work-no">03</span>
           <span class="badge play">PLAY</span>
           <img src="images/thumbs/work7.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
           <video data-src="images/work7.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
@@ -185,7 +123,68 @@
         </div>
       </a>
     </article>
-    <article class="work-card reveal" data-filter="ui play" data-date="2026-05-26" data-no="8" style="--d:2">
+    <article class="work-card reveal" data-filter="interaction unity play" data-date="2026-07-24" data-no="4" style="--d:0">
+      <a href="work5.html" data-cursor="VIEW">
+        <div class="work-media">
+          <span class="work-no">04</span>
+          <span class="badge play">PLAY</span>
+          <img src="images/thumbs/work5.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
+        </div>
+        <div class="work-body">
+          <h2>UNSPOKEN</h2>
+          <p>参加者自身が<wbr>操作体系を<wbr>構成する<wbr>ハンドジェスチャ・インタラクション</p>
+          <ul class="tags"><li>Unity</li><li>ハンドジェスチャ</li><li>個人制作</li></ul>
+          <div class="work-meta"><span>2026.07</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
+        </div>
+      </a>
+    </article>
+    <article class="work-card reveal" data-filter="game unity play" data-date="2026-06-23" data-no="5" style="--d:1">
+      <a href="work3.html" data-cursor="VIEW">
+        <div class="work-media">
+          <span class="work-no">05</span>
+          <span class="badge play">PLAY</span>
+          <img src="images/thumbs/work3.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
+        </div>
+        <div class="work-body">
+          <h2>CHROMATIC SHIFT</h2>
+          <p>背景色を<wbr>切り<wbr>替えて<wbr>足場や<wbr>箱を<wbr>消しながら<wbr>進む<wbr>3Dパズルアクション</p>
+          <ul class="tags"><li>Unity</li><li>3D</li><li>個人制作</li></ul>
+          <div class="work-meta"><span>2026.06</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
+        </div>
+      </a>
+    </article>
+    <article class="work-card reveal" data-filter="game processing play" data-date="2026-10-28" data-no="6" style="--d:2">
+      <a href="work11.html" data-cursor="VIEW">
+        <div class="work-media">
+          <span class="work-no">06</span>
+          <span class="badge play">PLAY</span>
+          <img src="images/thumbs/work11.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <video data-src="images/work11.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="work-body">
+          <h2>ZooCrane</h2>
+          <p class="ap">ローポリのどうぶつをつかむ、2本アームのクレーンゲーム</p>
+          <ul class="tags"><li>Processing</li><li>WebGL</li><li>個人制作</li></ul>
+          <div class="work-meta"><span>2026.10</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
+        </div>
+      </a>
+    </article>
+    <article class="work-card reveal" data-filter="web play" data-date="2026-05-12" data-no="7" style="--d:0">
+      <a href="work9.html" data-cursor="VIEW">
+        <div class="work-media">
+          <span class="work-no">07</span>
+          <span class="badge play">WEB APP</span>
+          <img src="images/thumbs/work9.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
+        </div>
+        <div class="work-body">
+          <h2>Snapmap</h2>
+          <p class="ap">気になる場所のURLをカードにして、地図に保存・共有するWebアプリ</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>地図</li></ul>
+          <div class="work-meta"><span>2026.05</span><span>詳しく見る <span class="arrow">→</span></span></div>
+        </div>
+      </a>
+    </article>
+    <article class="work-card reveal" data-filter="ui play" data-date="2026-05-26" data-no="8" style="--d:1">
       <a href="work8.html" data-cursor="VIEW">
         <div class="work-media">
           <span class="work-no">08</span>
@@ -201,33 +200,65 @@
         </div>
       </a>
     </article>
-    <article class="work-card reveal" data-filter="web play" data-date="2026-05-12" data-no="9" style="--d:0">
-      <a href="work9.html" data-cursor="VIEW">
-        <div class="work-media">
-          <span class="work-no">09</span>
-          <span class="badge play">WEB APP</span>
-          <img src="images/thumbs/work9.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
-        </div>
-        <div class="work-body">
-          <h2>Snapmap</h2>
-          <p class="ap">気になる場所のURLをカードにして、地図に保存・共有するWebアプリ</p>
-          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>地図</li></ul>
-          <div class="work-meta"><span>2026.05</span><span>詳しく見る <span class="arrow">→</span></span></div>
-        </div>
-      </a>
-    </article>
-    <article class="work-card reveal" data-filter="vision matlab" data-date="2026-05-25" data-no="10" style="--d:1">
+    <article class="work-card reveal" data-filter="vision matlab web play" data-date="2026-05-25" data-no="9" style="--d:2">
       <a href="work10.html" data-cursor="VIEW">
         <div class="work-media">
-          <span class="work-no">10</span>
-          <span class="badge">VISION</span>
+          <span class="work-no">09</span>
+          <span class="badge play">PLAY</span>
           <img src="images/thumbs/work10.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="work-body">
           <h2>ダンス動画の<wbr>骨格推定</h2>
-          <p class="ap">人物検出と17点の骨格推定を組み合わせ、動画の動きを可視化</p>
-          <ul class="tags"><li>MATLAB</li><li>YOLOv4</li><li>HRNet</li></ul>
+          <p class="ap">動画の動きを17点で可視化。ブラウザでも骨格推定を試せる</p>
+          <ul class="tags"><li>MATLAB</li><li>HRNet</li><li>MoveNet</li></ul>
           <div class="work-meta"><span>2026.05</span><span>詳しく見る <span class="arrow">→</span></span></div>
+        </div>
+      </a>
+    </article>
+    <article class="work-card reveal" data-filter="processing tool play" data-date="2025-09-12" data-no="10" style="--d:0">
+      <a href="work1.html" data-cursor="VIEW">
+        <div class="work-media">
+          <span class="work-no">10</span>
+          <span class="badge play">PLAY</span>
+          <img src="images/thumbs/work1.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
+        </div>
+        <div class="work-body">
+          <h2>ScrumCanvas</h2>
+          <p>ラグビーの<wbr>サインプレーを<wbr>可視化する<wbr>3D戦術シミュレーター</p>
+          <ul class="tags"><li>Processing</li><li>3D</li><li>個人制作</li></ul>
+          <div class="work-meta"><span>2025.09</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
+        </div>
+      </a>
+    </article>
+    <article class="work-card reveal" data-filter="film" data-date="2026-06-12" data-no="11" style="--d:1">
+      <a href="work4.html" data-cursor="VIEW">
+        <div class="work-media">
+          <span class="work-no">11</span>
+          <span class="badge">VIDEO</span>
+          <img src="images/thumbs/work4.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <video data-src="images/work4.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="work-body">
+          <h2>DriftWalk Theater</h2>
+          <p>RDWと<wbr>GVSを<wbr>用いた、<wbr>映像視聴中の<wbr>直線<wbr>移動感維持型 歩行誘導システム<wbr>（ビデオプロトタイプ）</p>
+          <ul class="tags"><li>映像</li><li>ビデオプロトタイプ</li><li>個人制作</li></ul>
+          <div class="work-meta"><span>2026.06</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
+        </div>
+      </a>
+    </article>
+    <article class="work-card reveal" data-filter="film" data-date="2026-06-15" data-no="12" style="--d:2">
+      <a href="work6.html" data-cursor="VIEW">
+        <div class="work-media">
+          <span class="work-no">12</span>
+          <span class="badge">VIDEO</span>
+          <img src="images/thumbs/work6.jpg" alt="" width="960" height="540" loading="lazy" decoding="async">
+          <video data-src="images/work6.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="work-body">
+          <h2>エレベーター</h2>
+          <p>作業を<wbr>終えた<wbr>主人公が、<wbr>帰る<wbr>ために<wbr>エレベーターへ<wbr>向かう。<wbr>何気ない<wbr>日常の<wbr>中に<wbr>違和感が<wbr>入り込む短編ホラー。</p>
+          <ul class="tags"><li>映像</li><li>ホラー</li><li>個人制作</li></ul>
+          <div class="work-meta"><span>2026.06</span><span>詳しく<wbr>見る<wbr> <span class="arrow">→</span></span></div>
         </div>
       </a>
     </article>
@@ -254,9 +285,9 @@
     <svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20"/></svg>↑
   </button>
   <script src="js/main.js"></script>
-  <script src="js/v2.js?v=20261101145932"></script>
-  <script src="js/v2-motion.js?v=20261101145932"></script>
-  <script src="js/v3.js?v=20261101145932"></script>
-  <script src="js/works.js?v=20261101145932"></script>
+  <script src="js/v2.js?v=20261105180000"></script>
+  <script src="js/v2-motion.js?v=20261105180000"></script>
+  <script src="js/v3.js?v=20261105180000"></script>
+  <script src="js/works.js?v=20261105180000"></script>
 </body>
 </html>

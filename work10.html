@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ダンス動画の骨格推定 | WORKS</title>
-  <meta name="description" content="YOLOv4とHRNetを組み合わせ、ダンス動画の人物から17点の骨格を可視化するMATLAB作品。処理の工夫と課題を紹介します。">
+  <meta name="description" content="YOLOv4とHRNetで17点の骨格を可視化するMATLAB作品。比較映像と、動画・カメラで試せるMoveNetのWeb体験版を紹介します。">
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark"; }
     catch (e) { document.documentElement.dataset.theme = "dark"; }
@@ -14,9 +14,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="css/v2.css?v=20261101145932">
-  <link rel="stylesheet" href="css/v2-motion.css?v=20261101145932">
-  <link rel="stylesheet" href="css/v3.css?v=20261101145932">
+  <link rel="stylesheet" href="css/v2.css?v=20261105180000">
+  <link rel="stylesheet" href="css/v2-motion.css?v=20261105180000">
+  <link rel="stylesheet" href="css/v3.css?v=20261105180000">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ<wbr>スキップ</a>
@@ -38,13 +38,14 @@
 
   <main id="main" tabindex="-1">
     <section class="detail-hero">
-      <div class="bg" style="background-image:url(images/work10.jpg)" aria-hidden="true"></div>
+      <div class="bg" style="background-image:url(images/work10_hero.jpg)" aria-hidden="true"></div>
       <div class="wrap">
-        <p class="no" data-hero>Work 10 <span>/ 10</span></p>
+        <p class="no" data-hero>Work 09 <span>/ 12</span></p>
         <h1 data-split data-hero>ダンス動画の<wbr>骨格推定</h1>
         <p class="lead reveal ap" data-hero>動画から人物と17点の骨格を検出し、動きを可視化するMATLABプログラム</p>
         <div class="detail-links reveal" data-hero>
-          <a class="btn primary" href="#result">処理結果を見る ↓</a>
+          <a class="btn primary" href="#play">Webで試す ↓</a>
+          <a class="btn" href="#result">MATLABの処理結果 ↓</a>
           <a class="btn" href="https://github.com/Eisuke29/dance-pose-estimation" target="_blank" rel="noopener">GitHub ↗</a>
           <a class="btn" href="#how">処理の流れ ↓</a>
           <a class="btn" href="#info">作品について ↓</a>
@@ -59,6 +60,20 @@
           <p class="lead reveal">ダンス動画の人物を見つけ、<strong>関節と骨格を重ねて動きを見える形にする</strong>プログラムです。</p>
           <p class="reveal">人物の検出にはYOLOv4、17点のキーポイントの検出にはHRNetを使用。2つの学習済みモデルをつなぎ、動画の全フレームを処理してMP4へ書き出します。</p>
           <p class="reveal">既存のモデルをただ使うだけでなく、各関数の役割を確かめながらコードを記述しました。Claudeには関数の説明やデバッグの支援を受けています。</p>
+        </div>
+      </section>
+      <section class="detail-section" id="play">
+        <h2 class="reveal">Play <small>ブラウザで試す</small></h2>
+        <div class="reveal">
+          <a class="play-cta" href="play/pose-estimation/">
+            <span class="play-cta-icon" aria-hidden="true">▶</span>
+            <span class="play-cta-text"><b>骨格推定を試す</b><small>サンプル・動画・カメラで動きを見る</small></span>
+          </a>
+          <ul class="play-req"><li><span>端末</span>PC・スマホ</li><li><span>使うもの</span>動画、またはカメラ</li><li><span>初回読み込み</span>約8MB</li></ul>
+          <p class="play-sub ap">映像に骨格を重ねたり、骨格だけの表示や手の軌跡に切り替えたりできます。映像はブラウザの中で処理します。</p>
+        </div>
+        <div class="prose ap">
+          <p class="reveal"><strong>Web体験版には軽量なMoveNetを使用しています。</strong>下のMATLAB原版（YOLOv4＋HRNet）とは別のモデルです。1人の姿勢を推定し、画像保存・対応ブラウザでの無音録画も試せます。</p>
         </div>
       </section>
       <section class="detail-section" id="result">
@@ -81,24 +96,34 @@
       <section class="detail-section">
         <h2 class="reveal">Findings <small>結果と課題</small></h2>
         <div class="prose ap">
-          <p class="reveal">掲載した8秒・12fps（96フレーム）の例は、MATLAB R2026aで約7分4秒かけて処理しました。制作時の検証では、激しい動きや前屈みの姿勢では、人物の検出失敗や骨格のずれが見られました。</p>
+          <p class="reveal">掲載した8秒・12fps（96フレーム）の例は、MATLAB R2026aで約7分4秒かけて処理しました。制作時には、激しい動きや前屈みの姿勢で人物の検出失敗や骨格のずれが見られました。</p>
           <p class="reveal">明度補正による精度改善は、今回の映像では明確に確認できていません。照明条件を変えた比較、軽量モデルやGPUの利用、前後フレームからの補間が今後の改善点です。</p>
         </div>
       </section>
       <section class="detail-section" id="info">
         <h2 class="reveal">Information <small>作品情報</small></h2>
         <dl class="meta-grid reveal ap">
-          <div><dt>提出日</dt><dd>2026年5月25日（MATLABの最終課題）</dd></div>
-          <div><dt>動作環境</dt><dd>Windows 11 / MATLAB R2026a</dd></div>
-          <div><dt>使用技術</dt><dd>YOLOv4・HRNet / Image Processing Toolbox・Computer Vision Toolbox・Deep Learning Toolbox</dd></div>
-          <div><dt>実装</dt><dd>コードは本人が記述。Claudeは関数の説明・デバッグ・構成の支援に使用</dd></div>
-          <div><dt>公開内容</dt><dd>ソースコード・フリー素材での比較映像・処理の説明と課題</dd></div>
+        <div><dt>制作の場</dt><dd>MATLABの授業</dd></div>
+        <div><dt>時期</dt><dd>2026年5月</dd></div>
+        <div><dt>動作環境</dt><dd>Windows 11 / MATLAB R2026a</dd></div>
+        <div><dt>使用技術</dt><dd>YOLOv4・HRNet / Image Processing Toolbox・Computer Vision Toolbox・Deep Learning Toolbox</dd></div>
+        <div><dt>実装</dt><dd>コードは本人が記述。Claudeは関数の説明・デバッグ・構成の支援に使用</dd></div>
+        <div><dt>Web体験版</dt><dd>2026年11月追加 / JavaScript・TensorFlow.js・MoveNet SinglePose Lightning（MATLAB原版とは別モデル）</dd></div>
+        <div><dt>掲載内容</dt><dd>ソースコード・フリー素材での比較映像・ブラウザ体験版・処理の説明と課題</dd></div>
         </dl>
       </section>
+    <section class="detail-section" id="updates">
+      <h2 class="reveal">Updates <small>更新履歴</small></h2>
+      <ol class="updates reveal">
+        <li><time>2026.11</time><span>ブラウザで試せるWeb体験版を追加</span></li>
+        <li><time>2026.11</time><span>フリー素材で再実行し、このサイトに掲載</span></li>
+        <li><time>2026.05</time><span>MATLABの授業で提出</span></li>
+      </ol>
+    </section>
     </div>
     <nav class="pager" aria-label="前後の作品">
-      <a href="work9.html"><small>← Prev / 09</small><b>Snapmap</b></a>
-      <a href="work1.html"><small>Next / 01 →</small><b>ScrumCanvas</b></a>
+      <a href="work8.html"><small>← Prev / 08</small><b>McDonald's App Trace</b></a>
+      <a href="work1.html"><small>Next / 10 →</small><b>ScrumCanvas</b></a>
     </nav>
   </main>
 
@@ -116,8 +141,8 @@
     <svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20"/></svg>↑
   </button>
   <script src="js/main.js"></script>
-  <script src="js/v2.js?v=20261101145932"></script>
-  <script src="js/v2-motion.js?v=20261101145932"></script>
-  <script src="js/v3.js?v=20261101145932"></script>
+  <script src="js/v2.js?v=20261105180000"></script>
+  <script src="js/v2-motion.js?v=20261105180000"></script>
+  <script src="js/v3.js?v=20261105180000"></script>
 </body>
 </html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ZooCrane | Web版</title>
+  <meta name="description" content="ローポリのどうぶつをつかむ2本アームのクレーンゲーム。Processing 版を JavaScript と WebGL に移植したブラウザ版">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@700&display=swap">
+  <link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { --ink: #2F5D7C; --panel: rgba(255, 255, 255, 0.88); }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #D9EEF6; color: var(--ink); font-family: "BIZ UDGothic", "Yu Gothic", sans-serif; font-weight: 700; }
+    #view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+    #view:active { cursor: grabbing; }
+    .panel { position: fixed; background: var(--panel); border-radius: 14px; }
+    #status { left: 16px; top: 16px; display: grid; grid-template-columns: auto auto; gap: 2px 12px; align-items: baseline; padding: 10px 18px; font-size: 14px; pointer-events: none; }
+    #credits { font-size: 26px; }
+    #score { font-size: 20px; }
+    .top-right { position: fixed; right: 16px; top: 16px; display: flex; gap: 8px; }
+    button { font: inherit; color: inherit; border: 0; cursor: pointer; }
+    .chip { padding: 12px 18px; border-radius: 14px; background: var(--panel); font-size: 15px; }
+    .chip:hover { background: #fff; }
+    #step { left: 50%; bottom: 96px; transform: translateX(-50%); padding: 12px 24px; font-size: clamp(15px, 2.2vw, 20px); white-space: nowrap; pointer-events: none; }
+    #message { position: fixed; left: 50%; top: 34%; font-size: clamp(36px, 7vw, 76px); color: #E8483A; text-shadow: 3px 4px 0 #fff; white-space: nowrap; opacity: 0; pointer-events: none; }
+    #got { position: fixed; right: 16px; bottom: 96px; font-size: 15px; text-shadow: 0 1px 0 #fff; pointer-events: none; }
+    #help { left: 16px; bottom: 16px; padding: 8px 14px; max-width: calc(100vw - 230px); font-size: 13px; line-height: 1.6; pointer-events: none; }
+    .controls { position: fixed; right: 16px; bottom: 16px; display: flex; gap: 12px; }
+    .hold { width: 72px; height: 72px; border-radius: 50%; color: #fff; font-size: 34px; line-height: 1; opacity: 0.45; touch-action: none; user-select: none; -webkit-user-select: none; box-shadow: 0 6px 0 rgba(0, 0, 0, 0.25); transition: opacity 0.2s, transform 0.08s; }
+    .hold.is-on { opacity: 1; }
+    .hold.is-down { transform: translateY(4px); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25); }
+    #btnRight { background: #E8483A; }
+    #btnUp { background: #3A7BD5; }
+    #nogl { position: fixed; inset: 0; display: grid; place-content: center; padding: 24px; text-align: center; background: #D9EEF6; }
+    #nogl[hidden] { display: none; }
+    [hidden] { display: none !important; }
+    /* スマホ：マウスの説明は出さず、3Dの画面を隠さない */
+    @media (max-width: 720px), (max-height: 500px) {
+      #help { display: none; }
+      #got { right: auto; left: 16px; bottom: 20px; max-width: calc(100vw - 210px); }
+    }
+    @media (max-width: 720px) {
+      #status { top: 68px; left: 12px; padding: 6px 14px; }
+      #credits { font-size: 20px; }
+      #score { font-size: 16px; }
+      .top-right { left: 12px; right: 12px; top: 12px; }
+      .chip { flex: 1; padding: 11px 6px; font-size: 13px; text-align: center; white-space: nowrap; }
+      #step { bottom: 104px; max-width: calc(100vw - 24px); }
+    }
+    @media (max-height: 500px) {
+      #status { top: 10px; left: 12px; padding: 4px 12px; }
+      .top-right { top: 10px; right: 12px; }
+      .chip { padding: 9px 12px; font-size: 13px; }
+      #step { bottom: 14px; padding: 9px 16px; }
+      #got { display: none; }
+      .hold { width: 62px; height: 62px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="view" aria-label="クレーンゲームの3D画面"></canvas>
+
+  <div id="status" class="panel" role="status">
+    <span>のこり</span><span id="credits">10 回</span>
+    <span>GET</span><span id="score">0 個</span>
+  </div>
+  <div class="top-right">
+    <button type="button" class="chip" id="viewBtn">視点：正面</button>
+    <button type="button" class="chip" id="resetBtn">やり直す</button>
+    <a class="chip" href="../../work11.html" style="color:inherit;text-decoration:none">作品ページへ</a>
+  </div>
+  <div id="step" class="panel" aria-live="polite"></div>
+  <div id="message" aria-live="polite"></div>
+  <div id="got"></div>
+  <div id="help" class="panel">→ ↑：クレーン（押している間だけ動く）　ドラッグ：視点を回す　クリック：視点の切り替え　ホイール：ズーム　Shift＋ホイール：近づく　1〜3：視点　R：やり直し</div>
+  <div class="controls">
+    <button type="button" class="hold" id="btnRight" aria-label="押している間、右へ">→</button>
+    <button type="button" class="hold" id="btnUp" aria-label="押している間、奥へ">↑</button>
+  </div>
+  <div id="nogl" hidden><p>このブラウザでは WebGL が使えないため、遊べません。</p></div>
+
+  <script src="zoocrane.js?v=20261105130000"></script>
+</body>
+</html>

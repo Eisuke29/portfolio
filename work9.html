@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Snapmap | WORKS</title>
-  <meta name="description" content="ゼミのエージェントコーディング入門で制作した地図アプリ。気になる場所のURLをカードにして保存し、地図から見返したり友人に共有したりできます。">
+  <meta name="description" content="渡邊研ゼミのエージェントコーディング入門の回で制作した地図アプリ。気になる場所のURLをカードにして保存し、地図から見返したり友人に共有したりできます。">
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark"; }
     catch (e) { document.documentElement.dataset.theme = "dark"; }
@@ -14,9 +14,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="css/v2.css?v=20261101145932">
-  <link rel="stylesheet" href="css/v2-motion.css?v=20261101145932">
-  <link rel="stylesheet" href="css/v3.css?v=20261101145932">
+  <link rel="stylesheet" href="css/v2.css?v=20261105180000">
+  <link rel="stylesheet" href="css/v2-motion.css?v=20261105180000">
+  <link rel="stylesheet" href="css/v3.css?v=20261105180000">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ<wbr>スキップ</a>
@@ -38,9 +38,9 @@
 
   <main id="main" tabindex="-1">
     <section class="detail-hero">
-      <div class="bg" style="background-image:url(images/work9.jpg)" aria-hidden="true"></div>
+      <div class="bg" style="background-image:url(images/work9_hero.jpg)" aria-hidden="true"></div>
       <div class="wrap">
-        <p class="no" data-hero>Work 09 <span>/ 10</span></p>
+        <p class="no" data-hero>Work 07 <span>/ 12</span></p>
         <h1 data-split data-hero>Snapmap</h1>
         <p class="lead reveal ap" data-hero>気になる場所のURLをカードにして、地図に保存・共有するWebアプリ</p>
         <div class="detail-links reveal" data-hero>
@@ -58,7 +58,7 @@
         <h2 class="reveal">About <small>説明</small></h2>
         <div class="prose about ap">
           <p class="lead reveal">気になるお店や施設のページを、<strong>場所のカードにして地図へ保存</strong>するアプリです。</p>
-          <p class="reveal">ゼミの<strong>「エージェントコーディング入門」</strong>で制作しました。URLから場所の情報をまとめ、「行きたい・行った」や星の評価と一緒に記録できます。</p>
+          <p class="reveal">渡邊研ゼミの<strong>「エージェントコーディング入門」</strong>の回で制作しました。URLから場所の情報をまとめ、「行きたい・行った」や星の評価と一緒に記録できます。</p>
           <p class="reveal">保存した場所は地図と一覧で見返せます。友人にカードを送ったり、届いたカードを自分の地図に取り込んだりする機能も備えています。</p>
         </div>
       </section>
@@ -66,8 +66,8 @@
       <section class="detail-section" id="guide">
         <h2 class="reveal">Guide <small>使い方動画</small></h2>
         <figure class="media-figure reveal">
-          <div class="player"><video src="media/snapmap/tutorial.mp4" poster="media/snapmap/tutorial.jpg" controls playsinline preload="metadata">お使いのブラウザでは動画を再生できません。</video></div>
-          <figcaption class="ap">ログインから保存・検索・共有まで（44秒・無音）。画面は公共施設のサンプルデータ、ログインは説明用の図です。地図：© OpenStreetMap contributors</figcaption>
+          <div class="player"><video src="media/snapmap/tutorial.mp4?v=20261105180000" poster="media/snapmap/tutorial.jpg" controls playsinline preload="metadata">お使いのブラウザでは動画を再生できません。</video></div>
+          <figcaption class="ap">ログインから保存・検索・共有まで（38秒）。画面は公共施設のサンプルデータ、ログインは説明用の図です。音楽：魔王魂地図：© OpenStreetMap contributors</figcaption>
         </figure>
       </section>
       <section class="detail-section" id="play">
@@ -118,19 +118,26 @@
       <section class="detail-section" id="info">
         <h2 class="reveal">Information <small>作品情報</small></h2>
         <dl class="meta-grid reveal ap">
-          <div><dt>制作の場</dt><dd>ゼミ「エージェントコーディング入門」</dd></div>
-          <div><dt>制作時期</dt><dd>2026年5月</dd></div>
-          <div><dt>発表日</dt><dd>2026年5月12日（前期B2ゼミ・デモ発表）</dd></div>
-          <div><dt>使用技術</dt><dd>Next.js・React・TypeScript・Tailwind CSS・Framer Motion</dd></div>
-          <div><dt>地図・データ</dt><dd>Leaflet・OpenStreetMap・Nominatim・Supabase・Gemini API</dd></div>
-          <div><dt>公開</dt><dd>Vercel（Googleアカウントでログイン）</dd></div>
+        <div><dt>制作の場</dt><dd>渡邊研ゼミ</dd></div>
+        <div><dt>時期</dt><dd>2026年5月</dd></div>
+        <div><dt>使用技術</dt><dd>Next.js・React・TypeScript・Tailwind CSS・Framer Motion</dd></div>
+        <div><dt>地図・データ</dt><dd>Leaflet・OpenStreetMap・Nominatim・Supabase・Gemini API</dd></div>
+        <div><dt>公開</dt><dd>Vercel（Googleアカウントでログイン）</dd></div>
         </dl>
       </section>
+    <section class="detail-section" id="updates">
+      <h2 class="reveal">Updates <small>更新履歴</small></h2>
+      <ol class="updates reveal">
+        <li><time>2026.11</time><span>使い方動画を「地図にピンを刺す」コンセプトで作り直し</span></li>
+        <li><time>2026.11</time><span>スマホ・横向きの表示を改善、このサイトに掲載</span></li>
+        <li><time>2026.05</time><span>渡邊研ゼミでデモ発表</span></li>
+      </ol>
+    </section>
     </div>
 
     <nav class="pager" aria-label="前後の作品">
-      <a href="work8.html"><small>← Prev / 08</small><b>McDonald's App Trace</b></a>
-      <a href="work10.html"><small>Next / 10 →</small><b>ダンス動画の骨格推定</b></a>
+      <a href="work11.html"><small>← Prev / 06</small><b>ZooCrane</b></a>
+      <a href="work8.html"><small>Next / 08 →</small><b>McDonald's App Trace</b></a>
     </nav>
   </main>
 
@@ -148,8 +155,8 @@
     <svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20"/></svg>↑
   </button>
   <script src="js/main.js"></script>
-  <script src="js/v2.js?v=20261101145932"></script>
-  <script src="js/v2-motion.js?v=20261101145932"></script>
-  <script src="js/v3.js?v=20261101145932"></script>
+  <script src="js/v2.js?v=20261105180000"></script>
+  <script src="js/v2-motion.js?v=20261105180000"></script>
+  <script src="js/v3.js?v=20261105180000"></script>
 </body>
 </html>

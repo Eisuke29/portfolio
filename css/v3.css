@@ -120,7 +120,7 @@ a.contact-item:hover .arrow { transform: translate(6px, -6px); }
 }
 
 /* ---------- 5. 作品カード：サムネが白い作品は番号を濃くする ---------- */
-.work-card[data-no="7"] .work-no { color: #0a1020; text-shadow: none; }
+.work-card:has(a[href="work7.html"]) .work-no { color: #0a1020; text-shadow: none; }
 
 /* ---------- 6. History（年表）：線がスクロールに合わせて伸び、通り過ぎた点が光る ---------- */
 .history {
@@ -337,3 +337,73 @@ button.play-cta { border: 0; font: inherit; cursor: pointer; text-align: left; }
 .snapmap-screen-note a { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 480px) { .snapmap-screens { gap: 12px; } .snapmap-screens .zoomable { border-radius: 12px; } }
 @media (max-width: 360px) { .detail-hero h1 { font-size: clamp(2.25rem, 11vw, 2.6rem); } }
+
+/* ---------- 10. 作品ページの先頭：文字と画像を重ねない（2026-11-03 Claude）----------
+   以前は画像の上に題名を重ねていたため、画面内の文字やロゴと題名が被って読みにくかった。
+   PC は「左に文字・右に額縁の画像」、狭い画面は「文字の下に画像」にする */
+.detail-hero {
+  min-height: 0;
+  align-items: center;
+  gap: clamp(28px, 4vw, 56px);
+  padding: calc(var(--header-h) + clamp(32px, 6vw, 72px)) 0 clamp(40px, 6vw, 80px);
+  overflow: visible;
+}
+.detail-hero::before { display: none; }
+.detail-hero .bg {
+  position: relative;
+  inset: auto;
+  z-index: 0;
+  width: min(1280px, 100% - var(--gutter) * 2);
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  filter: none;
+  transform: none !important;
+  box-shadow: 0 0 0 1px var(--line-strong), 0 40px 80px -40px rgba(0, 0, 0, 0.9), 0 0 120px -40px var(--accent);
+  grid-row: 2;
+}
+[data-theme="light"] .detail-hero .bg { filter: none; opacity: 1; }
+.detail-hero .wrap { grid-row: 1; }
+.detail-hero h1 { font-size: clamp(2.4rem, 7vw, 5.6rem); line-height: 1.05; }
+@media (min-width: 1100px) {
+  .detail-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+  .detail-hero .wrap { grid-column: 1; width: auto; margin: 0; padding: 0; }
+  .detail-hero .bg { grid-column: 2; grid-row: 1; width: 100%; margin: 0; aspect-ratio: 16 / 10; }
+  .detail-hero h1 { font-size: clamp(2.6rem, 4.4vw, 4.8rem); }
+}
+
+/* ---------- 11. トップの横スクロール：縦に少しだけ動かないようにする ----------
+   カードが乗せたときに浮く分だけ上下に余白を取り、はみ出しでスクロールが生まれないよう縦は隠す */
+.rail {
+  overflow-y: hidden;
+  padding-top: 18px;
+  padding-bottom: 30px;
+  margin-top: clamp(18px, 3.4vw, 46px);
+  margin-bottom: -10px;
+  touch-action: pan-x pan-y;
+}
+
+/* ---------- 12. 更新履歴（各作品ページ・トップ） ---------- */
+.updates { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.updates li { display: grid; grid-template-columns: 6em 1fr; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 0.9rem; line-height: 1.7; word-break: auto-phrase; }
+.updates time { font-family: var(--font-mono, monospace); font-size: 0.8rem; letter-spacing: 0.06em; color: var(--muted); padding-top: 0.15em; }
+
+/* ---------- 13. 作品カード：説明文の行数が違っても、タグ・区切り線・日付の高さをそろえる ---------- */
+.work-card > a { display: flex; flex-direction: column; }
+.work-card .work-media { flex: none; }
+.work-card .work-body { flex: 1 1 auto; display: flex; flex-direction: column; }
+.work-card .tags { margin-top: auto; padding-top: 12px; align-items: baseline; }
+.work-card .work-meta { align-items: baseline; }
+
+/* ---------- 14. 更新履歴：作品情報と同じ列・同じ線にそろえる ---------- */
+.updates { border-top-color: var(--line-strong); }
+.updates li { font-size: inherit; align-items: baseline; }
+.updates li > span { font-size: 0.9rem; }
+.updates time { padding-top: 0; }
+@media (min-width: 561px) { .updates li { grid-template-columns: 8em 1fr; gap: 16px; padding: 14px 0; } }

@@ -1,0 +1,32 @@
+BISTRO KART audio sources (downloaded 2026-11-03; free, no account required)
+
+Credit line for the settings panel:
+音楽：魔王魂 / 効果音：効果音ラボ
+
+== BGM: 魔王魂 (Maou Damashii) / composer 森田交一 ==
+Site: https://maou.audio/    Terms: https://maou.audio/rule/
+Terms summary: free for games (non-commercial and commercial), credit required ("音楽：魔王魂"), do not redistribute a track on its own.
+- public/assets/audio/bgm/menu.mp3  = アコースティック07 (ループ対応版)  https://maou.audio/bgm_acoustic07/  file: https://maou.audio/sound/bgm/maou_loop_bgm_acoustic07.mp3
+  Credit: 音楽：魔王魂「アコースティック07」 https://maou.audio/
+- public/assets/audio/bgm/race.mp3  = サイバー01 (ループ対応版)  https://maou.audio/bgm_cyber01/  file: https://maou.audio/sound/bgm/maou_loop_bgm_cyber01.mp3
+  Credit: 音楽：魔王魂「サイバー01」 https://maou.audio/
+
+== Sound effects: 効果音ラボ (Sound Effect Lab) ==
+Site: https://soundeffect-lab.info/    Terms: https://soundeffect-lab.info/agreement/
+Terms summary: free incl. games, credit optional, do not redistribute the files on their own. Credit given anyway: 「効果音：効果音ラボ」 https://soundeffect-lab.info/
+Files (public/assets/audio/sfx/<name>.mp3  <-  original page / file name):
+- click      <- ボタン・システム音 / 決定ボタンを押す31   https://soundeffect-lab.info/sound/button/mp3/decision31.mp3
+- select     <- ボタン・システム音 / 決定ボタンを押す26   https://soundeffect-lab.info/sound/button/mp3/decision26.mp3
+- countdown  <- ボタン・システム音 / カーソル移動3       https://soundeffect-lab.info/sound/button/mp3/cursor3.mp3
+- go         <- ボタン・システム音 / 決定ボタンを押す18   https://soundeffect-lab.info/sound/button/mp3/decision18.mp3
+- nice       <- ボタン・システム音 / 成功音               https://soundeffect-lab.info/sound/button/mp3/success1.mp3
+- jump       <- アニメ・コミカル / ジャンプ               https://soundeffect-lab.info/sound/anime/mp3/jump-anime1.mp3
+- trick      <- アニメ・コミカル / キラッ1                https://soundeffect-lab.info/sound/anime/mp3/kira1.mp3
+- tumble     <- アニメ・コミカル / ボヨヨーン             https://soundeffect-lab.info/sound/anime/mp3/boyoyon1.mp3
+- bump       <- アニメ・コミカル / ボヨン                 https://soundeffect-lab.info/sound/anime/mp3/boyon1.mp3
+- pickup     <- アニメ・コミカル / アイテムを入手1 (3.3秒→1.4秒に短縮)  https://soundeffect-lab.info/sound/anime/mp3/item-get1.mp3
+- boost      <- アニメ・コミカル / 超高速ダッシュ         https://soundeffect-lab.info/sound/anime/mp3/machdash1.mp3
+- finish     <- アニメ・コミカル / ラッパのファンファーレ https://soundeffect-lab.info/sound/anime/mp3/trumpet1.mp3
+- land       <- 戦闘 / ジャンプの着地                     https://soundeffect-lab.info/sound/battle/mp3/landing1.mp3
+- wall       <- 日常・その他 / 壁をドンと叩く             https://soundeffect-lab.info/sound/various/mp3/wall-hit1.mp3
+- happy      <- 日常・その他 / 小さなホールでの拍手1 (7.6秒→2.2秒に短縮)  https://soundeffect-lab.info/sound/various/mp3/hall-clapping-hands1.mp3

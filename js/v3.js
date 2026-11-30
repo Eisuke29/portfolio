@@ -84,4 +84,8 @@
       box.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   });
+
+  /* ---------- 4. トップの横スクロール：縦には動かさない ---------- */
+  const worksRail = document.querySelector(".rail");
+  if (worksRail) worksRail.addEventListener("scroll", () => { if (worksRail.scrollTop) worksRail.scrollTop = 0; }, { passive: true });
 })();

@@ -1,0 +1,10 @@
+BISTRO KART production assets
+
+Characters use the Quaternius Universal Animation Library Standard UAL1_Standard.glb (CC0 1.0 Universal).
+Croissant, baguette, and coffee-cup base geometry use Kenney Food Kit GLB models (CC0).
+The chassis is based on Kenney Car Kit kart-oobi.glb (CC0); embedded wheels and bundled character were removed.
+Files here retain the license texts supplied in the downloaded archives.
+
+Amazon Lumberyard Bistro Exterior (source package): https://developer.nvidia.com/orca/amazon-lumberyard-bistro. Licensed under Creative Commons Attribution 4.0 International; full source license text: BistroCCBY4.txt.
+The public city.glb derives from BistroExterior.fbx with the exterior geometry/layout retained. Compressed DDS material maps were converted and resized for glTF: BaseColor, ORM using the documented Specular channels (R=AO, G=roughness, B=metallic), and OpenGL normal maps (DirectX green inverted; BC5/ATI2 Z reconstructed). Runtime textures are embedded in city.glb; editable converted maps are kept under the task's working/converted_textures directory.
+The public environment.hdr is the Bistro package's SanGiuseppeBridge HDR from HDRI Haven (now Poly Haven): https://polyhaven.com/a/san_giuseppe_bridge. Poly Haven identifies this environment as CC0; see the asset page for its current license and provenance.

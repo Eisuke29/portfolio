@@ -15,9 +15,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="css/v2.css?v=20261101145932">
-  <link rel="stylesheet" href="css/v2-motion.css?v=20261101145932">
-  <link rel="stylesheet" href="css/v3.css?v=20261101145932">
+  <link rel="stylesheet" href="css/v2.css?v=20261105180000">
+  <link rel="stylesheet" href="css/v2-motion.css?v=20261105180000">
+  <link rel="stylesheet" href="css/v3.css?v=20261105180000">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ<wbr>スキップ</a>
@@ -41,7 +41,7 @@
     <section class="detail-hero">
       <div class="bg" style="background-image:url(images/work7.jpg)" aria-hidden="true"></div>
       <div class="wrap">
-        <p class="no" data-hero>Work 07 <span>/ 10</span></p>
+        <p class="no" data-hero>Work 03 <span>/ 12</span></p>
         <h1 data-split data-hero>みんなの組体操</h1>
         <p class="lead reveal ap" data-hero>カメラの前でポーズをとるだけで、約600人の棒人間がその形の組体操をつくるインタラクション</p>
         <div class="detail-links reveal" data-hero>
@@ -61,7 +61,7 @@
         <p class="lead reveal">画面に触らなくても楽しめる、写真を撮るときのように<strong>ポーズをとるだけ</strong>で遊べるインタラクションです。</p>
         <p class="reveal">カメラの前に立つと5秒のカウントダウンのあと撮影され、写った人の形が切り抜かれます。すると舞台の両端で待っていた<strong>約600人の棒人間</strong>が走ったり跳んだりして集まり、肩の上に乗り合いながら、その形をした組体操を組み上げます。完成するとまた次の撮影が始まり、ポーズを変えるたびに、必要なところだけが組み直されていきます。</p>
         <p class="reveal">操作の説明を読まなくても、カメラの前で手を広げたり、腕を上げたりするだけで遊べることを大切にしました。棒人間の走る・跳ぶ動きには実際のモーションキャプチャのデータを使い、たくさんの人が自分の形をつくってくれる楽しさが伝わるようにしています。</p>
-        <p class="reveal">WP実習の任意課題として、AI（Claude Opus 5.5）と対話しながら個人で制作しました。</p>
+        <p class="reveal">WP実習で、AI（Claude Opus 5.5）と対話しながら個人で制作しました。</p>
       </div>
     </section>
     <section class="detail-section" id="play">
@@ -77,8 +77,8 @@
           <p class="play-sub ap">カメラが使えないときは、用意した5つの人の形（両腕を広げる・腕を上げる・腰に手など）で動きます。</p>
         </div>
         <figure class="tutorial-video">
-          <video src="play/kumitaiso/tutorial.mp4?v=20261101145932" poster="play/kumitaiso/tutorial.jpg?v=20261101145932" controls muted playsinline preload="none"></video>
-          <figcaption>遊び方（40秒）</figcaption>
+          <video src="play/kumitaiso/tutorial.mp4?v=20261105180000" poster="play/kumitaiso/tutorial.jpg?v=20261105180000" controls playsinline preload="none"></video>
+          <figcaption>遊び方（40秒）／ 音楽：魔王魂</figcaption>
         </figure>
       </div>
     </section>
@@ -109,17 +109,26 @@
     <section class="detail-section" id="info">
       <h2 class="reveal">Information <small>作品情報</small></h2>
       <dl class="meta-grid reveal">
-        <div><dt>動作環境</dt><dd>PC の Web ブラウザ<wbr>（Chrome など）＋ カメラ<wbr> / HTML・CSS・JavaScript、<wbr>TensorFlow.js</dd></div>
-        <div><dt>制作時期</dt><dd>2026年10月<wbr>（2年次 秋学期 WP実習 任意課題）</dd></div>
+        <div><dt>制作の場</dt><dd>WP実習</dd></div>
+        <div><dt>時期</dt><dd>2026年10月</dd></div>
         <div><dt>制作形態</dt><dd>個人制作<wbr>（AI：Claude Opus 5.5 と<wbr>対話しながら<wbr>制作）</dd></div>
+        <div><dt>動作環境</dt><dd>PC の Web ブラウザ<wbr>（Chrome など）＋ カメラ<wbr> / HTML・CSS・JavaScript、<wbr>TensorFlow.js</dd></div>
         <div><dt>クレジット</dt><dd>動きのデータ：CMU Graphics Lab Motion Capture Database、<wbr>ACCAD Motion Capture（CC BY 3.0）<wbr> / MediaPipe・MoveNet・TensorFlow.js（Apache License 2.0）</dd></div>
       </dl>
+    </section>
+    <section class="detail-section" id="updates">
+      <h2 class="reveal">Updates <small>更新履歴</small></h2>
+      <ol class="updates reveal">
+        <li><time>2026.10</time><span>遊び方動画を公開</span></li>
+        <li><time>2026.10</time><span>このサイトでブラウザ版を公開</span></li>
+        <li><time>2026.10</time><span>WP実習で制作</span></li>
+      </ol>
     </section>
     </div>
 
     <nav class="pager" aria-label="前後の作品">
-      <a href="work6.html"><small>← Prev / 06</small><b>エレベーター</b></a>
-      <a href="work8.html"><small>Next / 08 →</small><b>McDonald&#39;s App Trace</b></a>
+      <a href="work2.html"><small>← Prev / 02</small><b>チャンバラ <span class="nw">-RING OUT-</span></b></a>
+      <a href="work5.html"><small>Next / 04 →</small><b>UNSPOKEN</b></a>
     </nav>
   </main>
 
@@ -137,8 +146,8 @@
     <svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20"/></svg>↑
   </button>
   <script src="js/main.js"></script>
-  <script src="js/v2.js?v=20261101145932"></script>
-  <script src="js/v2-motion.js?v=20261101145932"></script>
-  <script src="js/v3.js?v=20261101145932"></script>
+  <script src="js/v2.js?v=20261105180000"></script>
+  <script src="js/v2-motion.js?v=20261105180000"></script>
+  <script src="js/v3.js?v=20261105180000"></script>
 </body>
 </html>
