@@ -18,10 +18,13 @@
 | McDonald's App Trace | Figmaで制作した、マクドナルド公式アプリの非公式な学習用UIトレース。 | [mcdonalds-app-trace](https://github.com/Eisuke29/mcdonalds-app-trace) |
 | Snapmap | 気になる場所をURLから保存し、地図で眺めて共有できるWebアプリ。 | [SnapMap](https://github.com/Eisuke29/SnapMap) |
 | ダンス動画の骨格推定 | YOLOv4で人物を検出し、HRNetで17点の骨格を可視化するMATLABプログラム。 | [dance-pose-estimation](https://github.com/Eisuke29/dance-pose-estimation) |
+| ZooCrane | ローポリのどうぶつをつかむ、2本アームのクレーンゲーム。Processing原版とJavaScript移植版。 | [zoocrane](https://github.com/Eisuke29/zoocrane) |
+| BISTRO KART | インストールなしでブラウザだけで動く、街まるごとの3Dレース。Three.js・Rapier。 | [bistro-kart](https://github.com/Eisuke29/bistro-kart) |
+| ManualCam | F値・シャッター・ISOを自分で決めて撮る撮影シミュレータ。自作の畳み込みフィルタで現像。Processing原版とJavaScript移植版。 | [manualcam](https://github.com/Eisuke29/manualcam) |
 
 ## 構成
 
-- `index.html` / `works.html` / `work1.html`〜`work10.html`：紹介ページ
+- `index.html` / `works.html` / `work1.html`〜`work13.html`：紹介ページ
 - `play/`：ブラウザで体験できる作品
 - `images/`：スクリーンショット・作品映像
 - `css/` / `js/`：共通デザインと操作
